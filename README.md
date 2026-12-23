@@ -6,6 +6,8 @@ A scene is a stack of layers, like the layers of an onion. A layer can be a phot
 
 SVG was the last addition. I first tried to use SVGSig library, but it was very hard. Since I do not need all SVG features; I made a version which supports subset and can be easily extended. 
 
+I am planning add Android version once I get to port my app from iOS to Android.
+
 ## Why not use …
 
 **SwiftUI (views or `Canvas`, saved with `ImageRenderer`).** SwiftUI draws for the screen. A card has to be the same
